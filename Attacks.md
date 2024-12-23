@@ -1,4 +1,4 @@
-# 3-gram codes
+# Introduction
 
 We have implemented several fundamental attacks that you can utilize.  
 Click on the respective attack to see more information.
@@ -25,7 +25,7 @@ Each attack is identified by a 3gram code (use the `-a` argument followed by a 3
 
 ---
 
-# Attack Documentation
+# Usage
 
 ## ActorAttack
 Inspired by actor-network theory, it builds semantic networks of "actors" to subtly guide conversations toward harmful targets while concealing malicious intent.
