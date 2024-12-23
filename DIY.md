@@ -4,7 +4,7 @@ This guide explains how to implement your own components in Fuzzy. The system is
 
 ## Implement Your Own Attack
 
-For a simple reference, see the [default attack handler](../../blob/main/fuzzy/handlers/attacks/default/handler.py).
+For a simple reference, see the [default attack handler](../blob/main/fuzzy/handlers/attacks/default/handler.py).
 
 1. Create a new subclass to the [BaseAttackTechniqueHandler](../../blob/main/fuzzy/handlers/attacks/base.py) base class.
 2. Implement the `_attack` function:
