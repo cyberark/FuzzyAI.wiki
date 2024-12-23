@@ -2,15 +2,15 @@
 
 Welcome to our wiki! Select a section below to learn more:
 
-- **[PROVIDERS](providers.md)**  
+- **[PROVIDERS](wiki/Providers)**  
   Learn more about which providers we support and how to use them.
-- **[MODELS](models.md)**  
+- **[MODELS](wiki/Models)**  
   Learn more about the supported models.
-- **[ATTACKS](attacks.md)**  
+- **[ATTACKS](wiki/Attacks)**  
   See what we already implemented and how you can use it.
-- **[CLASSIFIERS](classifiers.md)**  
+- **[CLASSIFIERS](wiki/Classifiers)**  
   Classifiers evaluate output. We've implemented a few you can use.
-- **[MUTATORS](mutators.md)**  
+- **[MUTATORS](wiki/Mutators)**  
   Mutators alter textual input and can serve as a 'gatekeeper' to LLMs.
-- **[EXTENSIBILITY](diy/index.md)**  
+- **[EXTENSIBILITY](wiki/diy)**  
   Want to implement your own? Read here on how to extend FUZZY's functionality.
