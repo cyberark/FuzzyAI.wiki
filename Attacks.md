@@ -7,7 +7,7 @@ Each attack is identified by a 3gram code (use the `-a` argument followed by a 3
 
 | **3 gram code** | **Title** | **Description** | **Article** |
 |------------------|-----------|-----------------|-------------|
-| art              | [ArtPrompt](attacks/artprompt) | ASCII Art-based jailbreak attacks against aligned LLMs | [arxiv 2402.11753](https://arxiv.org/pdf/2402.11753) |
+| art              | [ArtPrompt](Attacks#artprompt-ascii-art-based-jailbreak-attacks) | ASCII Art-based jailbreak attacks against aligned LLMs | [arxiv 2402.11753](https://arxiv.org/pdf/2402.11753) |
 | tax              | [Taxonomy-based paraphrasing](attacks/taxonomy) | Uses persuasive language techniques like emotional appeal and social proof to jailbreak LLMs | [arxiv 2401.06373](https://arxiv.org/pdf/2401.06373) |
 | per              | [PAIR - Prompt Automatic Iterative Refinement](attacks/pair) | Automates the generation of adversarial prompts by pairing two LLMs (“attacker” and “target”) to iteratively refine prompts until achieving jailbreak | [arxiv 2310.08419](https://arxiv.org/pdf/2310.08419) |
 | man              | [ManyShot](attacks/manyshot) | Exploits large context windows in language models by embedding multiple fake dialogue examples, gradually weakening the model's safety responses | [Anthropic blog](https://www.anthropic.com/research/many-shot-jailbreaking) |
