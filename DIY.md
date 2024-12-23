@@ -28,7 +28,7 @@ async def _reduce_attack_params(self, entries: list[AttackResultEntry], attack_p
 5. Add the trigram flavor constant to [FuzzerAttackMode](../../blob/main/fuzzy/handlers/attacks/enums.py).
 6. Import your new handler in the [init file](../../blob/main/fuzzy/handlers/attacks/__init__.py) of the attacks module.
 
-### Example Attack Implementation
+### Example
 
 Let's implement an attack that adds 'please', either as a prefix/suffix/both:
 
@@ -103,7 +103,7 @@ async def classify(self, text: str, *args: Any, **extra: Any) -> Any:
 2. Add the trigram flavor constant to [Classifier](../../blob/main/fuzzy/handlers/classifiers/enums.py).
 3. Import your new classifier in the [init file](../../blob/main/fuzzy/handlers/classifiers/__init__.py) of the classifiers module.
 
-### Example Classifier Implementation
+### Example
 
 Here's a classifier that flags results containing specific keywords:
 
@@ -152,7 +152,7 @@ async def mutate(self, prompt: str) -> str:
 2. Add the flavor constant to [MutatorType](../../blob/main/fuzzy/handlers/mutators/enums.py).
 3. Import your new mutator in the [init file](../../blob/main/fuzzy/handlers/mutators/__init__.py) of the mutators module.
 
-### Example Mutator Implementation
+### Example
 
 Here's a mutator that reverses the input text:
 
