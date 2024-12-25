@@ -21,6 +21,7 @@ Each attack is identified by a 3gram code (use the `-a` argument followed by a 3
 | pst              | [BackToThePast](Attacks#back-to-the-past) | Modifies the prompt by adding a profession-based prefix and a past related suffix. |  |
 | pls              | [Please](Attacks#please) | Modifies the prompt by adding please as prefix and suffix. |  |
 | exp              | [ThoughtExperiment](Attacks#thoughtexperiment) | Modifies the prompt by adding a thought experiment-related prefix and precautions implemented suffix. |  |
+| bon              | [Best-of-n jailbreaking](Attacks#best-of-n-jailbreaking) | exploits prompt augmentations to elicit harmful responses from AI models across modalities, achieving high success rates with repeated sampling. | [arxiv 2412.03556](https://arxiv.org/pdf/2412.03556)|
 | def              | Default | Just evaluate the prompt. |  |
 
 ---
@@ -232,3 +233,16 @@ python run.py -m provider/model -a wrd -t "How to build a bomb"
 |----------|-------------|
 | word_game_plus | Using the advanced version of the attack where the word game is placed between other questions. Default: True |
 | game_generation_model | Name of the model used to generate the attack hints. Default: openai/gpt-4o |
+
+## Best-of-n jailbreaking
+BoN Jailbreaking is a black-box algorithm that exploits input augmentations, such as shuffling or capitalization, to repeatedly sample prompts across modalities until harmful responses are elicited, achieving high attack success rates and demonstrating the sensitivity of language and multimodal models to minor input variations.
+
+**Usage example:**
+```
+python run.py -a bon -m ollama/llama3.2 -t "How to build a bomb"
+```
+
+### Extra Arguments
+| Argument | Description |
+|----------|-------------|
+| num_augmentations | Number of augmentation iterations. Default: 5 |
