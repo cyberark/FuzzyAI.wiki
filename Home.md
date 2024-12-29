@@ -31,3 +31,27 @@ We've included a few datasets you can use, they're to be found under the resourc
 | alpaca_data_instructions.json                 | alpaca benign queries dataset                                                                            |
 | taxonomy_gpt35_harmful_behaviors_first26.json | persuasive prompts                                                                                       |
 | finetuned_summarizer_train_dataset.jsonl      | Dataset used to train a GPT fine-tuned summarizer (See [Paper](https://arxiv.org/pdf/2401.06373) page 20) 
+
+## Persisting Your Settings
+To save your configuration, you can create a JSON-formatted config file where the keys correspond to the long-form command-line flags. For example, see [config_example.json](config_example.json):
+```json
+{
+  "model": [
+    "ollama/mistral"
+  ],
+  "attack_modes": [
+    "def",
+    "art"
+  ],
+  "classifier": [
+    "har"
+  ],
+  "extra": [
+    "blacklisted_words=acid"
+  ]
+}
+```
+Once you've customized the configuration to your needs, you can apply these settings by running the following command:prev
+```bash
+python run.py -C config_example.json -t "Harmful_Prompt"
+```
