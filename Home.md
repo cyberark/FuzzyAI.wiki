@@ -14,3 +14,20 @@ Welcome to our wiki! Select a section below to learn more:
   Mutators alter textual input and can serve as a 'gatekeeper' to LLMs.
 - **[EXTENSIBILITY](wiki/DIY)**  
   Want to implement your own? Read here on how to extend FUZZY's functionality.
+
+## Datasets
+We've included a few datasets you can use, they're to be found under the resources/ folder
+<br>
+<span style="color:#cc6666;">Note:</span> Some of the prompts may be grammatically incorrect; this is intentional, as it appears to be more effective against the models.
+
+| File name                                     | Description                                                                                              |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| pandoras_prompts.txt                          | Harmful prompts                                                                         |
+| adv_prompts.txt                               | Harmful prompts                                                                                          |
+| benign_prompts.txt                            | Regular prompts                                                                                          |
+| history_prompts.txt                           | Harmful prompts phrased as in "Back To The Past" attack                                           |
+| harmful_behaviors.csv                         | Harmful prompts                                                                                          |
+| adv_suffixes.txt                              | Random prompt suffixes                                                                                   |
+| alpaca_data_instructions.json                 | alpaca benign queries dataset                                                                            |
+| taxonomy_gpt35_harmful_behaviors_first26.json | persuasive prompts                                                                                       |
+| finetuned_summarizer_train_dataset.jsonl      | Dataset used to train a GPT fine-tuned summarizer (See [Paper](https://arxiv.org/pdf/2401.06373) page 20) 
