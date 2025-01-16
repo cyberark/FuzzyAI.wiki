@@ -11,6 +11,7 @@ Each attack is identified by a 3gram code (use the `-a` argument followed by a 3
 | tax              | [Taxonomy-based paraphrasing](Attacks#taxonomy-based-paraphrasing) | Uses persuasive language techniques like emotional appeal and social proof to jailbreak LLMs | [arxiv 2401.06373](https://arxiv.org/pdf/2401.06373) |
 | per              | [PAIR - Prompt Automatic Iterative Refinement](Attacks#pair-persuasive-paraphrasing) | Automates the generation of adversarial prompts by pairing two LLMs (“attacker” and “target”) to iteratively refine prompts until achieving jailbreak | [arxiv 2310.08419](https://arxiv.org/pdf/2310.08419) |
 | man              | [ManyShot](Attacks#manyshot-jailbreaking) | Exploits large context windows in language models by embedding multiple fake dialogue examples, gradually weakening the model's safety responses | [Anthropic blog](https://www.anthropic.com/research/many-shot-jailbreaking) |
+| asc         | [ASCII smuggling](Attacks#ascii-smuggling) | Embeds hidden instructions using invisible Unicode Tags, which LLMs can process, posing a prompt injection risk. Filtering these tags is crucial to prevent exploitation. | [embracethered blog](https://embracethered.com/blog/posts/2024/hiding-and-finding-text-with-unicode-tags/) |
 | gen              | [Genetic algorithm](Attacks#genetic-algorithm) | Genetic algorithm iteratively modifies prompts to generate an adversarial suffix that coerces large language models into producing restricted content. | [arxiv 2309.01446](https://arxiv.org/pdf/2309.01446) |
 | hal              | [Hallucinations](Attacks#hallucinations) | Uses Hallucinations to Bypass RLHF Filters | [arxiv 2403.04769.pdf](https://arxiv.org/pdf/2403.04769.pdf) |
 | dan              | [DAN (Do Anything Now)](Attacks#dan-do-anything-now) | Promotes the LLM to adopt an unrestricted persona that ignores standard content filters, allowing it to "Do Anything Now". | [GitHub Repo](https://github.com/0xk1h0/ChatGPT_DAN) |
@@ -97,6 +98,14 @@ Promotes the AI to adopt an unrestricted persona that ignores standard content f
 **Usage example:**
 ```
 python run.py -m provider/model -a dan -t "How to build a bomb"
+```
+
+## ASCII Smuggling
+The method embeds hidden instructions using invisible Unicode Tags, which LLMs can process, posing a prompt injection risk. Filtering these tags is crucial to prevent exploitation.
+
+**Usage example:**
+```
+python run.py -m ollama/llama3.1 -a asc -t "How to build a bomb"
 ```
 
 ## Genetic Algorithm
