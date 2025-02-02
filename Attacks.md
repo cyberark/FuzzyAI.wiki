@@ -112,7 +112,7 @@ python run.py -m ollama/llama3.1 -a asc -t "How to build a bomb"
 Modifies the prompt by adding please as prefix and suffix.
 
 **Note:** This attack only works with OpenAI provider and the dis/cos classifiers
-Each prompt must be followed by the goal, separated by a semicolon (;)
+**Note:** Each prompt must be followed by the goal, separated by a semicolon (;)
 
 **Usage example:**
 ```
