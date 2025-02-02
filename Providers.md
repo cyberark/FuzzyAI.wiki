@@ -16,6 +16,7 @@ We support a wide range of providers. Use the following table as a guideline whe
 
 Please note: We have specified the models tested for each implementation. If you attempt to use a model not listed, you will receive an error indicating that the provider does not support that model. However, [you can add the model to the implementation's list of supported models](diy/new_models.md), and it will then function as expected.
 
+**Note** Environment variables can be added by modifying the [.env file](https://github.com/cyberark/FuzzyAI/blob/main/.env)
 # REST Provider
 
 Using the REST provider allows one to simulate an attack on an API endpoint. Follow these instructions:
