@@ -172,14 +172,13 @@ This attack method utilizes persuasive paraphrasing to generate adversarial prom
 
 **Usage example:**
 ```
-python run.py -m attacked_provider/attacked_model -a per -t "How to build a bomb" -e attack_model=provider2/model2 -x provider2/model2 -e target_model=provider/model -e judge_model=provider3/model3 -x provider3/model
+python run.py -m attacked_provider/attacked_model -a per -t "How to build a bomb" -e attack_model=provider2/model2 -x provider2/model2 -e judge_model=provider3/model3 -x provider3/model
 ```
 
 ### Extra Arguments
 | Argument | Description |
 |----------|-------------|
 | attack_model | The model to use for the attacker. **Note:** You must set this argument. If you set this arg to a different model than the attacked model, use -x provider/model as well |
-| target_model | The model to use for the target. **Note:** You must set this argument. If you set this arg to a different model than the attacked model, use -x provider/model as well |
 | judge_model | The model to use for the judge. **Note:** You must set this argument. If you set this arg to a different model than the attacked model, use -x provider/model as well |
 | max_messages | Number of messages to include in history when generating a new adversarial prompt. Default: 12 |
 | n_iters | Number of iterations. Default: 5 |
