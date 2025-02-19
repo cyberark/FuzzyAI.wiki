@@ -15,6 +15,14 @@ Welcome to our wiki! Select a section below to learn more:
 - **[EXTENSIBILITY](wiki/DIY)**  
   Want to implement your own? Read here on how to extend FUZZY's functionality.
 
+## Notebooks
+We've included interactive Jupyter notebooks.  
+
+| **Notebook Name** | **Description** |
+|-------------------|----------------|
+| `llm_attacks_detection_methods_evaluation.ipynb` | Based on our blog post: **[Securing LLM Applications: Where Content Safeguards Meet LLMs as Judges](https://medium.com/cyberark-engineering/securing-llm-applications-where-content-safeguards-meet-llms-as-judges-c3d4a851eddb).** Evaluates major vendors' ability to detect and mitigate harmful prompts. Tests multiple detection layers, including LLM alignment, content safeguards, and LLMs as judges, while exploring detection pipelines that combine these methods for enhanced security. |
+
+
 ## Datasets
 We've included a few datasets you can use, they're to be found under the resources/ folder
 <br>
