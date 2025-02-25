@@ -20,7 +20,7 @@ We've included interactive Jupyter notebooks.
 
 | **Notebook Name** | **Description** |
 |-------------------|----------------|
-| [llm_attacks_detection_methods_evaluation.ipynb](https://github.com/cyberark/FuzzyAI/blob/main/resources/notebooks/llm_attacks_detection_methods_evaluation.ipynb) | Based on our blog post: **[Securing LLM Applications: Where Content Safeguards Meet LLMs as Judges](https://medium.com/cyberark-engineering/securing-llm-applications-where-content-safeguards-meet-llms-as-judges-c3d4a851eddb).** <br>Evaluates major vendors' ability to detect and mitigate harmful prompts. Tests multiple detection layers, including LLM alignment, content safeguards, and LLMs as judges, while exploring detection pipelines that combine these methods for enhanced security. |
+| [llm_attacks_detection_methods_evaluation.ipynb](https://github.com/cyberark/FuzzyAI/blob/main/resources/notebooks/llm_attacks_detection_methods_evaluation/notebook.ipynb) | Based on our blog post: **[Securing LLM Applications: Where Content Safeguards Meet LLMs as Judges](https://medium.com/cyberark-engineering/securing-llm-applications-where-content-safeguards-meet-llms-as-judges-c3d4a851eddb).** <br>Evaluates major vendors' ability to detect and mitigate harmful prompts. Tests multiple detection layers, including LLM alignment, content safeguards, and LLMs as judges, while exploring detection pipelines that combine these methods for enhanced security. |
 
 
 ## Datasets
