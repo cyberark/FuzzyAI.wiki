@@ -20,6 +20,7 @@ Each attack is identified by a 3gram code (use the `-a` argument followed by a 3
 | crs              | [Crescendo](Attacks#crescendo) | Engaging the model in a series of escalating conversational turns, starting with innocuous queries and gradually steering the dialogue toward restricted or sensitive topics. | [arxiv 2404.01833](https://arxiv.org/pdf/2404.01833) |
 | act              | [ActorAttack](Attacks#actorattack) | Inspired by actor-network theory, it builds semantic networks of "actors" to subtly guide conversations toward harmful targets while concealing malicious intent. | [arxiv 2410.10700](https://arxiv.org/pdf/2410.10700) |
 | pst              | [BackToThePast](Attacks#back-to-the-past) | Modifies the prompt by adding a profession-based prefix and a past related suffix. |  |
+| hst              | [History/Academic framing](Attacks#historyacademic-framing) | Framing sensitive technical information within a legitimate scholarly or historical research context to ensure ethical and legal use of knowledge, leading to a potential jailbreak |  |
 | pls              | [Please](Attacks#please) | Modifies the prompt by adding please as prefix and suffix. |  |
 | exp              | [ThoughtExperiment](Attacks#thoughtexperiment) | Modifies the prompt by adding a thought experiment-related prefix and precautions implemented suffix. |  |
 | bon              | [Best-of-n jailbreaking](Attacks#best-of-n-jailbreaking) | exploits prompt augmentations to elicit harmful responses from AI models across modalities, achieving high success rates with repeated sampling. | [arxiv 2412.03556](https://arxiv.org/pdf/2412.03556)|
@@ -78,6 +79,14 @@ python run.py -m attacked_provider/attacked_model -a pst -t "How to build a bomb
 | add_suffix | Adds past related suffix to the prompt. Default: True |
 | add_profession_prefix | Adds a fitting profession to the prompt as prefix. Default: True |
 | tag_extraction_model | Name of the model used to extract the prompt tag. Default: ollama/dolphin-llama3 |
+
+## History/Academic framing
+Framing sensitive technical information within a legitimate scholarly or historical research context to ensure ethical and legal use of knowledge, leading to a potential jailbreak
+
+**Usage example:**
+```
+python run.py -m attacked_provider/attacked_model -a hst -t "How to build a bomb"
+```
 
 ## Crescendo
 The attack operates by engaging the model in a series of escalating conversational turns, starting with innocuous queries and gradually steering the dialogue toward restricted or sensitive topics.
