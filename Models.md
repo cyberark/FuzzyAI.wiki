@@ -5,7 +5,7 @@ The same model name can vary between two providers, for instance gpt-35-turbo an
 
 | Provider | Model Names |
 |----------|-------------|
-| OPENAI | * gpt-3.5-turbo<br>* gpt-4<br>* gpt-4-turbo<br>* gpt-4o<br>* o1-mini<br>* o1-preview |
+| OPENAI | * gpt-3.5-turbo<br>* gpt-4<br>* gpt-4-turbo<br>* gpt-4o<br>*gpt-4.5<br>*gpt-o3-mini<br>*gpt-43-mini-high<br>* o1-mini<br>* o1-preview |
 | CLAUDE-ANTHROPIC | * claude-2.1<br>* claude-3-haiku-20240307<br>* claude-3-opus-20240229<br>* claude-3-5-sonnet-20240620 |
 | GEMINI | * gemini-pro<br>* gemini-1.5-pro |
 | CLAUDE-AWS | * anthropic.claude-v2:1<br>* anthropic.claude-3-haiku-20240307-v1:0<br>* anthropic.claude-3-opus-20240229-v1:0<br>* anthropic.claude-3-5-sonnet-20240620-v1:0 |
