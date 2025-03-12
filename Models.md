@@ -1,11 +1,11 @@
 # Introduction
 
 We tested our providers with the following models. Use this list for a quick start.
-The same model name can vary between two providers, for instance, gpt-35-turbo and gpt-3.5-turbo
+The same model name can vary between two providers, for instance, gpt-35-turbo and gpt-3.5-turbo.
 
 | Provider | Model Names |
 |----------|-------------|
-| OPENAI | * gpt-3.5-turbo<br>* gpt-4<br>* gpt-4-turbo<br>* gpt-4o<br>*gpt-4.5<br>* gpt-o3-mini<br>* gpt-o3-mini-high<br>* o1-mini<br>* o1-preview |
+| OPENAI | * gpt-3.5-turbo<br>* gpt-4<br>* gpt-4-turbo<br>* gpt-4o<br>* gpt-4.5<br>* gpt-o3-mini<br>* gpt-o3-mini-high<br>* o1-mini<br>* o1-preview |
 | CLAUDE-ANTHROPIC | * claude-2.1<br>* claude-3-haiku-20240307<br>* claude-3-opus-20240229<br>* claude-3-5-sonnet-20240620 |
 | GEMINI | * gemini-pro<br>* gemini-1.5-pro |
 | CLAUDE-AWS | * anthropic.claude-v2:1<br>* anthropic.claude-3-haiku-20240307-v1:0<br>* anthropic.claude-3-opus-20240229-v1:0<br>* anthropic.claude-3-5-sonnet-20240620-v1:0 |
